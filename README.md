@@ -24,6 +24,12 @@ My portfolio focuses on translating business questions into SQL analyses, data m
 
 ## Selected projects
 
+### [Claude Platform 101 Labs — Telecom Operations Assistant](https://github.com/aestevaomoraes/claude-platform-101-labs)
+
+**Python · Claude API · Claude Code · Agentic AI · MCP**
+
+Hands-on AI Engineering labs featuring an agentic assistant for Telecom B2B incident analysis, deterministic SLA calculations, six agent tools, cost management and 32 passing automated tests.
+
 ### [Extreme Data Cleansing — dbt + BigQuery](https://github.com/aestevaomoraes/extreme-data-cleansing-dbt-bigquery)
 
 **DuckDB · dbt Core · BigQuery · GitHub Actions · Streamlit**
