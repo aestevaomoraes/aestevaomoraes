@@ -30,6 +30,12 @@ My portfolio focuses on translating business questions into SQL analyses, data m
 
 Hands-on AI Engineering labs featuring an agentic assistant for Telecom B2B incident analysis, deterministic SLA calculations, six agent tools, cost management and 32 passing automated tests.
 
+### [Customer Churn Dashboard — Harness Engineering & CI/CD](https://github.com/aestevaomoraes/customer-churn-dashboard)
+
+**Python · JavaScript · Chart.js · GitHub Actions · GitHub Pages · Harness Engineering**
+
+Interactive executive dashboard analyzing **594,194 customers** from Kaggle Playground Series S6E3 (Predict Customer Churn), built from scratch using **Harness Engineering** practices across Google Antigravity and Claude Code. Compacts an ~80 MB dataset into a 41 KB JSON, enforces strict `AGENTS.md` / `CLAUDE.md` context and `.gitignore` guardrails, and runs **26 automated tests** (data integrity + UI across 1,440 filter combinations and responsive viewports) on GitHub Actions. Key finding: churn drops from **54.35%** in the first 6 months to **5.27%** after 48 months, with **22.52%** of customers accounting for **27.90%** of monthly revenue. Includes a [live GitHub Pages dashboard](https://aestevaomoraes.github.io/customer-churn-dashboard/) with dark/light mode and dynamic cross-filtering.
+
 ### [Extreme Data Cleansing — dbt + BigQuery](https://github.com/aestevaomoraes/extreme-data-cleansing-dbt-bigquery)
 
 **DuckDB · dbt Core · BigQuery · GitHub Actions · Streamlit**
