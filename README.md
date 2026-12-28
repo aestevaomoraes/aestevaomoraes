@@ -30,6 +30,13 @@ My portfolio focuses on translating business questions into SQL analyses, data m
 
 Hands-on AI Engineering labs featuring an agentic assistant for Telecom B2B incident analysis, deterministic SLA calculations, six agent tools, cost management and 32 passing automated tests.
 
+### [Airline Satisfaction Dashboard — Harness Engineering, Skills & CI/CD](https://github.com/aestevaomoraes/airline-satisfaction-dashboard)
+
+**Python · JavaScript · SVG/CSS · GitHub Actions · GitHub Pages · Harness Engineering**
+
+Interactive executive dashboard analyzing **699,635 passengers** from Kaggle Playground Series S6E10 (Predicting Airline Satisfaction), built end-to-end with **Harness Engineering** across Google Antigravity and Claude Code. Compacts a 64.13 MB raw CSV into a **432.3 KB pre-aggregated JSON cube** (369 filter combinations) for exact weighted averages with zero external chart dependencies. Enforces `AGENTS.md` / `CLAUDE.md` context, a reusable `executive-dashboard` **`SKILL.md`**, `.gitignore` guardrails, and automated **GitHub Actions** validation (`validate.yml`). Features a dynamic **"Leitura do recorte"** executive summary card (live delta vs. baseline, findings, recommendations, and small-sample alerts for *n* < 500). Key finding: overall satisfaction is **44.4%**, ranging from **72.5%** in Business to **16.8%** in Economy, and dropping from **45.2%** (on time) to **30.6%** (16–60 min arrival delay). Includes a [live GitHub Pages dashboard](https://aestevaomoraes.github.io/airline-satisfaction-dashboard/) with dark/light mode and responsive cross-filtering.
+
+
 ### [Customer Churn Dashboard — Harness Engineering & CI/CD](https://github.com/aestevaomoraes/customer-churn-dashboard)
 
 **Python · JavaScript · Chart.js · GitHub Actions · GitHub Pages · Harness Engineering**
