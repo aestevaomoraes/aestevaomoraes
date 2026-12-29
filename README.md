@@ -30,6 +30,13 @@ My portfolio focuses on translating business questions into SQL analyses, data m
 
 Hands-on AI Engineering labs featuring an agentic assistant for Telecom B2B incident analysis, deterministic SLA calculations, six agent tools, cost management and 32 passing automated tests.
 
+### [Telecom Repair Manager — Local-First SQLite WASM, PWA & Harness Engineering](https://github.com/aestevaomoraes/telecom-repair-manager)
+
+**HTML5 · CSS3 · JavaScript · SQLite WASM (`sql.js`) · IndexedDB · Chart.js · PWA · GitHub Actions**
+
+Local-first web application (zero backend) for telecom fault tracking, ticketing, repair logs, POP/asset management, and operational KPIs (**SLA compliance**, **MTTR**, and **recurring assets**), built end-to-end with **Harness Engineering** across Google Antigravity, Claude Code, and independent read-only review with OpenAI Codex. Features a deterministic 2026 synthetic dataset (**1,000 tickets**), Admindek-inspired dashboard with `30D`/`90D`/`ANO` time-series charts, transactional ticket status workflows, business-invariant `.db` backup validation, CSV export, multi-tab revision locking (`BroadcastChannel` + `IndexedDB`), and offline-ready Service Worker with atomic versioned caching. Backed by a `schema.sql` single source of truth, deterministic `pre-commit` secret/data-leak hook (`core.hooksPath`), **106 Node.js + 19 Python tests**, and automated GitHub Actions CI/CD deploying to [GitHub Pages](https://aestevaomoraes.github.io/telecom-repair-manager/).
+
+
 ### [Employee Attrition Dashboard — People Analytics & Harness Engineering](https://github.com/aestevaomoraes/employee-attrition-dashboard)
 
 **Python · JavaScript · HTML/CSS · GitHub Actions · GitHub Pages · Harness Engineering**
