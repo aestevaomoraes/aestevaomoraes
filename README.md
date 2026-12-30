@@ -35,6 +35,14 @@ Rather than focusing on code alone, my portfolio prioritizes **business value, d
 - **Business problem:** Slow, manual triage of B2B telecom incidents and inconsistent SLA calculations.
 - **Solution & impact:** Built an agentic AI assistant with **6 specialized tools**, deterministic SLA calculation logic (preventing LLM hallucinations), API cost controls, and **32 passing automated tests**.
 
+### [Global E-Commerce Dashboard — Choropleth Map, Cohort/RFM & Harness Engineering](https://github.com/aestevaomoraes/global-ecommerce-dashboard)
+
+**Python · JavaScript (ES Modules) · D3/TopoJSON · Chart.js · GitHub Actions · GitHub Pages**
+
+* **Business problem:** Executive teams need unified visibility into global retail revenue, profit margins, customer retention, and country-level performance across thousands of orders without relying on slow, fragmented spreadsheets or external CDN dependencies.
+* **Solution & impact:** Built an interactive, offline-first executive dashboard analyzing **51,290 order lines** (**25,754** composite-key orders, **795** unique customers, **147** countries, **2011–2014**) from the Kaggle Global Superstore dataset (MIT). Compacts data into a **~550 KB gzipped** JSON payload with zero `NaN`/`Infinity` values and local assets in `docs/vendor/`. Features a **vector choropleth world map** (`countries-110m.json`) with **cross-filtering**, `Day / Month / Year` revenue vs. profit analysis, **cohort retention**, **RFM segmentation**, and category/product rankings (preserving all 6 territories without 110m polygons in totals and rankings), backed by layered **Harness Engineering** (`AGENTS.md`/`CLAUDE.md`, `scripts/pre-commit` hook with `--history`, 13 Python contract tests, 23 Node.js pure-module tests) and automated deployment to [GitHub Pages](https://aestevaomoraes.github.io/global-ecommerce-dashboard/).
+  
+
 ### [Telecom Repair Manager — Local-First Operations App](https://github.com/aestevaomoraes/telecom-repair-manager)
 **SQLite WASM · JavaScript · Chart.js · PWA · GitHub Actions**
 
