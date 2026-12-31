@@ -35,6 +35,14 @@ Rather than focusing on code alone, my portfolio prioritizes **business value, d
 - **Business problem:** Slow, manual triage of B2B telecom incidents and inconsistent SLA calculations.
 - **Solution & impact:** Built an agentic AI assistant with **6 specialized tools**, deterministic SLA calculation logic (preventing LLM hallucinations), API cost controls, and **32 passing automated tests**.
 
+### [Credit Risk Simulator — Behavior Scoring, Offline ML & Harness Engineering](https://github.com/aestevaomoraes/credit-risk-simulator)
+
+**Python · scikit-learn · JavaScript (ES Modules) · Playwright · GitHub Actions · GitHub Pages**
+
+- **Business problem:** Risk and finance leaders need to evaluate how tightening or relaxing credit cutoffs impacts portfolio retention, expected default loss, and net profit without relying on black-box models, external backends, or fragmented spreadsheets.
+- **Solution & impact:** Built an interactive, offline-first **behavior scoring** simulator on **30,000 credit card client records** (*Default of Credit Card Clients*), exporting a standardized Logistic Regression model (**ROC-AUC 0.7797**, **PR-AUC 0.5449**, **Brier 0.1350**) into pure JavaScript with **1.1e-10 max parity** vs. `scikit-learn`. Enforced Harness Engineering guardrails (`AGENTS.md` / `CLAUDE.md`, `tabular-ml-audit` skill, `pre-commit --history`, **31 Python + 15 Node + 8 Playwright E2E tests**, CI/CD deploy gate) and adjustable simulated assumptions (LGD, CCF, margin). Includes a [live GitHub Pages simulator](https://aestevaomoraes.github.io/credit-risk-simulator/) with dark/light mode, step-curve chart, and individual "what-if" scoring.
+  
+
 ### [Global E-Commerce Dashboard — Choropleth Map, Cohort/RFM & Harness Engineering](https://github.com/aestevaomoraes/global-ecommerce-dashboard)
 
 **Python · JavaScript (ES Modules) · D3/TopoJSON · Chart.js · GitHub Actions · GitHub Pages**
